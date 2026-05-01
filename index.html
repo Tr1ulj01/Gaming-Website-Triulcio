@@ -1,0 +1,36 @@
+<!--
+@Joshua Triulcio
+@Rostrevor College
+@Gaming Website
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gaming Website</title>
+</head>
+
+<body>
+
+    <iframe src="top.html" style="position: fixed;
+        top: 0px; left: 0px; height: 100px; width: 100%; z-index: 5;">
+    </iframe>
+
+    <iframe src="left.html" style="position: fixed;
+        top: 100px; left: 0px; height: 600px; width: 200px;">
+    </iframe>
+
+	<iframe src="home.html" style="position: absolute; z-index: 3;
+		top: 100px; left: 200px;
+		width: calc(100% - 200px);
+		height: calc(100% - 180px);"
+		name="vlad">
+</iframe>
+    
+    <iframe src="bottom.html" style="position: fixed;
+    bottom: 0px; left: 0px; height: 80px; width: 100%;
+    background-color: black; z-index: 5;">
+	</iframe>
+
+</body>
+</html>
